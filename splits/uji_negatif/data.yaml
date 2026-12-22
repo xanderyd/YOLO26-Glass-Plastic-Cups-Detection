@@ -1,0 +1,7 @@
+train: daftar_test.txt
+val: daftar_test.txt
+test: daftar_test.txt
+nc: 2
+names:
+  0: gelas_plastik
+  1: gelas_kaca

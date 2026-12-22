@@ -1,0 +1,21 @@
+{
+  "keterangan": "70/10/20 per kelompok kemiripan",
+  "seed": 42,
+  "statistik": {
+    "test": {
+      "gambar": 349,
+      "plastik": 290,
+      "kaca": 252
+    },
+    "train": {
+      "gambar": 1244,
+      "plastik": 949,
+      "kaca": 932
+    },
+    "val": {
+      "gambar": 186,
+      "plastik": 136,
+      "kaca": 122
+    }
+  }
+}

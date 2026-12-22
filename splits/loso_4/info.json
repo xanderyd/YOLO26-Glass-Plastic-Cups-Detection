@@ -1,0 +1,22 @@
+{
+  "keterangan": "latih tanpa rf_plastic_waste, uji = seluruh rf_plastic_waste",
+  "sumber_uji": "rf_plastic_waste",
+  "seed": 42,
+  "statistik": {
+    "test": {
+      "gambar": 541,
+      "plastik": 633,
+      "kaca": 0
+    },
+    "train": {
+      "gambar": 1052,
+      "plastik": 614,
+      "kaca": 1112
+    },
+    "val": {
+      "gambar": 186,
+      "plastik": 128,
+      "kaca": 194
+    }
+  }
+}

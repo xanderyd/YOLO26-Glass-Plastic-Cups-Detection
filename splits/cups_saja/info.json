@@ -1,0 +1,26 @@
+{
+  "keterangan": "latih/validasi hanya Cups; uji = uji utama semua sumber",
+  "seed": 42,
+  "statistik": {
+    "": {
+      "gambar": 1291,
+      "plastik": 964,
+      "kaca": 966
+    },
+    "test": {
+      "gambar": 349,
+      "plastik": 290,
+      "kaca": 252
+    },
+    "train": {
+      "gambar": 122,
+      "plastik": 108,
+      "kaca": 78
+    },
+    "val": {
+      "gambar": 17,
+      "plastik": 13,
+      "kaca": 10
+    }
+  }
+}

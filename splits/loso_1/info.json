@@ -1,0 +1,22 @@
+{
+  "keterangan": "latih tanpa lvis, uji = seluruh lvis",
+  "sumber_uji": "lvis",
+  "seed": 42,
+  "statistik": {
+    "test": {
+      "gambar": 530,
+      "plastik": 0,
+      "kaca": 1178
+    },
+    "train": {
+      "gambar": 1083,
+      "plastik": 1197,
+      "kaca": 108
+    },
+    "val": {
+      "gambar": 166,
+      "plastik": 178,
+      "kaca": 20
+    }
+  }
+}

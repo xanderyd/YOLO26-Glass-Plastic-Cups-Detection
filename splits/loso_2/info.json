@@ -1,0 +1,22 @@
+{
+  "keterangan": "latih tanpa rf_cups, uji = seluruh rf_cups",
+  "sumber_uji": "rf_cups",
+  "seed": 42,
+  "statistik": {
+    "test": {
+      "gambar": 171,
+      "plastik": 166,
+      "kaca": 122
+    },
+    "train": {
+      "gambar": 1343,
+      "plastik": 1003,
+      "kaca": 1018
+    },
+    "val": {
+      "gambar": 265,
+      "plastik": 206,
+      "kaca": 166
+    }
+  }
+}

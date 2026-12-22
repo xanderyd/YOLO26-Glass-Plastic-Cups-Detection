@@ -1,0 +1,11 @@
+splits/uji_negatif/images/neg-000000492954.jpg
+splits/uji_negatif/images/neg-000000084241.jpg
+splits/uji_negatif/images/neg-000000205834.jpg
+splits/uji_negatif/images/neg-000000136633.jpg
+splits/uji_negatif/images/neg-000000026454.jpg
+splits/uji_negatif/images/neg-000000128568.jpg
+splits/uji_negatif/images/neg-000000208778.jpg
+splits/uji_negatif/images/neg-000000027656.jpg
+splits/uji_negatif/images/neg-000000222299.jpg
+splits/uji_negatif/images/neg-000000570782.jpg
+splits/uji_negatif/images/neg-000000230701.jpg

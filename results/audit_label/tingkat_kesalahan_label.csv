@@ -1,0 +1,9 @@
+kelas,sumber,objek,salah,ragu,tingkat_salah,CI95
+gelas_kaca,lvis,91,3,1,0.03296703296703297,"(0.0069, 0.0933)"
+gelas_kaca,rf_cups,9,1,0,0.1111111111111111,"(0.0028, 0.4825)"
+gelas_plastik,rf_cups,14,11,0,0.7857142857142857,"(0.492, 0.9534)"
+gelas_plastik,rf_plastic_cups_test,29,0,2,0.0,"(0.0, 0.1194)"
+gelas_plastik,rf_plastic_waste,49,0,0,0.0,"(0.0, 0.0725)"
+gelas_plastik,taco,13,1,2,0.07692307692307693,"(0.0019, 0.3603)"
+gelas_kaca,semua,100,4,1,0.04,"(0.011, 0.0993)"
+gelas_plastik,semua,105,12,4,0.11428571428571428,"(0.0605, 0.1911)"

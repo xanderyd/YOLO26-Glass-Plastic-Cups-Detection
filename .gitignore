@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- Proyek ini ----
+# Gambar dan anotasi sumber tidak didistribusikan ulang (lihat README).
+dataset/
+splits/*/images/
+splits/*/labels/
+results/*/potongan/
+results/peta_aktivasi/
+results/_uji_asap/
+results/runs/*/uji/
+*.cache
+# Bobot model utama (YOLO26s, tiga benih) ikut diunggah.
+!results/runs/
+!results/runs/y26s_b*/weights/best.pt

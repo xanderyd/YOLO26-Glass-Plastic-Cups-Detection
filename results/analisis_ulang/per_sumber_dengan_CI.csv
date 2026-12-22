@@ -1,0 +1,7 @@
+sumber,gambar,kelas,n,benar,tertukar,terlewat,recall,recall_CI,tertukar_CI,fp_latar
+lvis,56,gelas_kaca,102,72,0,30,0.7058823529411765,"(0.6075, 0.792)","(0.0, 0.0355)",17
+rf_cups,18,gelas_plastik,30,29,0,1,0.9666666666666667,"(0.8278, 0.9992)","(0.0, 0.1157)",1
+rf_cups,18,gelas_kaca,8,7,1,0,0.875,"(0.4735, 0.9968)","(0.0032, 0.5265)",0
+rf_plastic_cups_test,63,gelas_plastik,65,59,0,6,0.9076923076923077,"(0.8098, 0.9654)","(0.0, 0.0552)",0
+rf_plastic_waste,44,gelas_plastik,52,52,0,0,1.0,"(0.9315, 1.0)","(0.0, 0.0685)",2
+taco,16,gelas_plastik,16,8,1,7,0.5,"(0.2465, 0.7535)","(0.0016, 0.3023)",2

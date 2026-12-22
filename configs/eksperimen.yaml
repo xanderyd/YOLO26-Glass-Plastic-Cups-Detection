@@ -1,0 +1,29 @@
+# Daftar percobaan revisi DSI. Semua memakai hyperparameter configs/train_similar.yaml proyek utama,
+# kecuali yang ditimpa di 'ubah'. Jalankan:  python scripts/jalankan_eksperimen.py --prioritas 1
+# Perkiraan waktu per run di RTX 4090 (960 px, 150 epoch): n ±25 mnt, s ±37 mnt, m ±70 mnt, 640 px ±20 mnt.
+#
+# prioritas 1 = minimum untuk menjawab Reviewer A (±12 jam GPU)
+# prioritas 2 = pelengkap (±8 jam GPU)
+
+benih: [0, 1, 2]
+
+percobaan:
+  # --- A4/A7a: varian YOLO26 dan beberapa benih acak pada pembagian 70/10/20 yang sudah dibersihkan ---
+  - {nama: y26s,        model: yolo26s.pt, data: utama, prioritas: 1}
+  - {nama: y26n,        model: yolo26n.pt, data: utama, prioritas: 1}
+  - {nama: y26m,        model: yolo26m.pt, data: utama, prioritas: 1}
+  # --- A6: pembanding keluarga YOLO lain ---
+  - {nama: y11s,        model: yolo11s.pt, data: utama, prioritas: 2}
+  - {nama: v8s,         model: yolov8s.pt, data: utama, prioritas: 2}
+  # --- A6/A7b/A7d: ablasi ukuran masukan dan bobot loss klasifikasi ---
+  - {nama: y26s_640,    model: yolo26s.pt, data: utama, prioritas: 1, ubah: {imgsz: 640}}
+  - {nama: y26s_cls05,  model: yolo26s.pt, data: utama, prioritas: 1, ubah: {cls: 0.5}}
+  # --- A2: generalisasi antarsumber (satu benih cukup; tiap run dievaluasi pada sumber yang ditinggalkan) ---
+  - {nama: loso_1,      model: yolo26s.pt, data: loso_1, prioritas: 1, benih: [0]}
+  - {nama: loso_2,      model: yolo26s.pt, data: loso_2, prioritas: 1, benih: [0]}
+  - {nama: loso_3,      model: yolo26s.pt, data: loso_3, prioritas: 1, benih: [0]}
+  - {nama: loso_4,      model: yolo26s.pt, data: loso_4, prioritas: 1, benih: [0]}
+  - {nama: loso_5,      model: yolo26s.pt, data: loso_5, prioritas: 1, benih: [0]}
+  - {nama: cups_saja,   model: yolo26s.pt, data: cups_saja, prioritas: 1, benih: [0, 1, 2]}
+  # --- A7c: biarkan early stopping bekerja (300 epoch, patience 50) untuk melihat titik jenuh ---
+  - {nama: y26s_e300,   model: yolo26s.pt, data: utama, prioritas: 2, benih: [0], ubah: {epochs: 300, patience: 50}}

@@ -1,0 +1,21 @@
+# Pemetaan kategori TACO -> kelas proyek. Kategori yang tidak disebut di sini diabaikan (tidak dilabeli).
+# Jumlah instance di TACO official (1500 gambar) dicantumkan sebagai komentar.
+mapping:
+  gelas_plastik:
+    - Disposable plastic cup   
+    - Other plastic cup        
+  gelas_kaca:
+    - Glass cup               
+
+# Kategori yang MIRIP target tapi sengaja tidak dimasukkan kelas mana pun.
+# Gambar yang hanya berisi kategori ini (tanpa target) disertakan sebagai contoh negatif
+# agar model belajar bahwa objek-objek ini BUKAN gelas plastik/kaca.
+# Pindahkan ke 'mapping' di atas bila Anda memutuskan lain.
+hard_negatives:
+  - Drink carton               # 45  (Tetra Pak: karton berlapis plastik/aluminium)
+  - Paper cup                  # 67
+  - Paper bag                  # 27
+  - Foam cup
+  - Glass jar
+  - Glass bottle
+  - Clear plastic bottle

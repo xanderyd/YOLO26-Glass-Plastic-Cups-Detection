@@ -1,0 +1,7 @@
+kelas,ukuran,n,benar,recall,CI,ditafsirkan
+gelas_plastik,kecil,4,1,0.25,"(0.0063, 0.8059)",False
+gelas_plastik,sedang,10,4,0.4,"(0.1216, 0.7376)",True
+gelas_plastik,besar,149,143,0.959731543624161,"(0.9144, 0.9851)",True
+gelas_kaca,kecil,1,0,0.0,"(0.0, 0.975)",False
+gelas_kaca,sedang,17,3,0.17647058823529413,"(0.038, 0.4343)",True
+gelas_kaca,besar,92,76,0.8260869565217391,"(0.733, 0.8972)",True

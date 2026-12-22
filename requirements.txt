@@ -1,0 +1,13 @@
+# Versi ultralytics dan albumentations dikunci sama dengan run artikel.
+# PyTorch versi GPU (CUDA) dipasang terpisah sesuai petunjuk https://pytorch.org/get-started/locally/
+ultralytics==8.4.70
+albumentations==2.0.8
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+matplotlib>=3.8
+pillow>=10
+pyyaml>=6
+opencv-python>=4.9
+psutil>=5.9        # dipakai notebook persiapan data
+streamlit>=1.40   # hanya untuk prototipe: streamlit run app.py

@@ -1,0 +1,22 @@
+{
+  "keterangan": "latih tanpa taco, uji = seluruh taco",
+  "sumber_uji": "taco",
+  "seed": 42,
+  "statistik": {
+    "test": {
+      "gambar": 121,
+      "plastik": 106,
+      "kaca": 6
+    },
+    "train": {
+      "gambar": 1420,
+      "plastik": 1069,
+      "kaca": 1109
+    },
+    "val": {
+      "gambar": 238,
+      "plastik": 200,
+      "kaca": 191
+    }
+  }
+}

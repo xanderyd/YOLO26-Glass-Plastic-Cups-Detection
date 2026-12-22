@@ -1,0 +1,7 @@
+kelas,sumber,n_besar,recall_besar,CI
+gelas_plastik,rf_cups,45,0.8222222222222222,"(0.6795, 0.92)"
+gelas_plastik,rf_plastic_cups_test,89,0.8764044943820225,"(0.7896, 0.9367)"
+gelas_plastik,rf_plastic_waste,130,0.9846153846153847,"(0.9455, 0.9981)"
+gelas_plastik,taco,10,0.9,"(0.555, 0.9975)"
+gelas_kaca,lvis,179,0.8156424581005587,"(0.751, 0.8696)"
+gelas_kaca,rf_cups,34,0.6764705882352942,"(0.4947, 0.8261)"

@@ -1,0 +1,17 @@
+dataset/raw/rf_cups/images/rf_cups-00000_0000.jpg
+dataset/raw/rf_cups/images/rf_cups-00024_0000.jpg
+dataset/raw/rf_cups/images/rf_cups-00038_0000.jpg
+dataset/raw/rf_cups/images/rf_cups-00048_0000.jpg
+dataset/raw/rf_cups/images/rf_cups-00063_0000.jpg
+dataset/raw/rf_cups/images/rf_cups-00081_0000.jpg
+dataset/raw/rf_cups/images/rf_cups-00098_0000.jpg
+dataset/raw/rf_cups/images/rf_cups-00098_0001.jpg
+dataset/raw/rf_cups/images/rf_cups-00108_0000.jpg
+dataset/raw/rf_cups/images/rf_cups-00112_0000.jpg
+dataset/raw/rf_cups/images/rf_cups-00117_0000.jpg
+dataset/raw/rf_cups/images/rf_cups-00117_0001.jpg
+dataset/raw/rf_cups/images/rf_cups-00122_0000.jpg
+dataset/raw/rf_cups/images/rf_cups-00129_0000.jpg
+dataset/raw/rf_cups/images/rf_cups-00131_0000.jpg
+dataset/raw/rf_cups/images/rf_cups-00134_0000.jpg
+dataset/raw/rf_cups/images/rf_cups-00140_0000.jpg

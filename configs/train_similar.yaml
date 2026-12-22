@@ -1,0 +1,45 @@
+# Hyperparameter training YOLO yang disetel untuk membedakan objek BERBAHAN BEDA tapi BERWARNA SAMA
+# (gelas plastik vs gelas kaca, kertas vs karton).
+# Semua nilai bisa ditimpa lewat argumen run_training()/train_or_reuse() di notebook, mis. epochs=50, imgsz=960.
+# Alasan tiap pilihan dijelaskan di notebook tahap 4 dan README bagian "Keputusan metodologi".
+
+# --- Umum ---
+epochs: 150
+patience: 30            # early stopping bila mAP val tidak naik 30 epoch
+imgsz: 960              # 960 agar objek kecil tetap terlihat (notebook: IMGSZ). Butuh GPU >= 12 GB untuk batch 16
+batch: 16               # turunkan ke 8 bila out-of-memory (mis. imgsz 960 di GPU 6 GB)
+optimizer: auto
+cos_lr: true
+seed: 42
+deterministic: true     # hasil eksperimen bisa direproduksi (penting untuk skripsi)
+plots: true
+
+# --- Loss ---
+cls: 1.0                # default 0.5; bobot klasifikasi dinaikkan karena kesulitan utamanya membedakan kelas
+
+# --- Augmentasi warna ---
+# Warna bukan petunjuk pembeda (sengaja sama), jadi hue nyaris tidak diubah,
+# sedangkan saturasi & kecerahan divariasikan agar model belajar dari tekstur,
+# transparansi, pantulan cahaya, ketebalan tepi, dan lipatan, bukan dari warna/pencahayaan.
+hsv_h: 0.005
+hsv_s: 0.5
+hsv_v: 0.4
+
+# --- Augmentasi geometri ---
+degrees: 5.0
+translate: 0.1
+scale: 0.5
+shear: 0.0
+perspective: 0.0
+flipud: 0.0             # gelas jarang terbalik di dunia nyata
+fliplr: 0.5
+
+# --- Augmentasi komposisi ---
+mosaic: 1.0
+close_mosaic: 15        # 15 epoch terakhir tanpa mosaic -> model melihat objek utuh dengan skala asli
+mixup: 0.0              # DIMATIKAN: mixup menumpuk 2 gambar transparan -> meniru efek "kaca/plastik bening" palsu
+cutmix: 0.0
+copy_paste: 0.0
+
+# Albumentations (kecerahan, gamma, CLAHE, white balance, bayangan, noise, blur, JPEG) diatur di notebook
+# tahap 0 (AUGMENTATIONS) karena berupa objek Python, lalu diteruskan ke train(augmentations=...).

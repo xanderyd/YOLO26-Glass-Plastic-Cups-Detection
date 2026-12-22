@@ -1,0 +1,404 @@
+{
+  "run": "y26s_cls05_b0",
+  "percobaan": "y26s_cls05",
+  "data": "utama",
+  "resmi_ultralytics": {
+    "precision": 0.9139995809356822,
+    "recall": 0.8157851881313997,
+    "mAP50": 0.8727768784105756,
+    "mAP50_95": 0.7476995480469818,
+    "ms_inferensi": 5.070621320998822
+  },
+  "semua": {
+    "metrik": {
+      "mAP50": 0.8727330965878308,
+      "mAP50_95": 0.754089996438479,
+      "AP50_plastik": 0.9354464213504786,
+      "AP50_kaca": 0.8100197718251829,
+      "mAP50_tanpa_kelas": 0.8886764425310636,
+      "mAP50_95_tanpa_kelas": 0.7700552697046227,
+      "recall_plastik": 0.9,
+      "recall_kaca": 0.753968253968254,
+      "precision_plastik": 0.9288256227758007,
+      "precision_kaca": 0.8154506437768241,
+      "tertukar_plastik_per_gt": 0.010344827586206896,
+      "tertukar_kaca_per_gt": 0.007936507936507936,
+      "akurasi_bahan_bersyarat": 0.9890350877192983,
+      "fp_latar_per_gambar": 0.166189111747851
+    },
+    "titik_conf025_iou050": {
+      "gelas_plastik": {
+        "n": 290,
+        "tp": 261,
+        "tertukar": 3,
+        "terlewat": 26,
+        "fp": 20,
+        "fp_latar": 18,
+        "precision": 0.9288256227758007,
+        "recall": 0.9,
+        "f1": 0.914185639229422,
+        "ditemukan": 264,
+        "tertukar_per_gt": 0.010344827586206896,
+        "tertukar_per_ditemukan": 0.011363636363636364,
+        "tertukar_per_ditemukan_CI95": [
+          0.0023,
+          0.0328
+        ]
+      },
+      "gelas_kaca": {
+        "n": 252,
+        "tp": 190,
+        "tertukar": 2,
+        "terlewat": 60,
+        "fp": 43,
+        "fp_latar": 40,
+        "precision": 0.8154506437768241,
+        "recall": 0.753968253968254,
+        "f1": 0.7835051546391752,
+        "ditemukan": 192,
+        "tertukar_per_gt": 0.007936507936507936,
+        "tertukar_per_ditemukan": 0.010416666666666666,
+        "tertukar_per_ditemukan_CI95": [
+          0.0013,
+          0.0371
+        ]
+      },
+      "fp_latar_per_gambar": 0.166189111747851
+    }
+  },
+  "per_sumber": {
+    "lvis": {
+      "metrik": {
+        "mAP50": 0.824297314818397,
+        "mAP50_95": 0.682451626355975,
+        "AP50_plastik": 0.0,
+        "AP50_kaca": 0.824297314818397,
+        "mAP50_tanpa_kelas": 0.8285800311905072,
+        "mAP50_95_tanpa_kelas": 0.6850441679278473,
+        "recall_plastik": 0.0,
+        "recall_kaca": 0.7674418604651163,
+        "precision_plastik": 0.0,
+        "precision_kaca": 0.8375634517766497,
+        "tertukar_plastik_per_gt": NaN,
+        "tertukar_kaca_per_gt": 0.0,
+        "akurasi_bahan_bersyarat": 1.0,
+        "fp_latar_per_gambar": 0.3018867924528302
+      },
+      "titik_conf025_iou050": {
+        "gelas_plastik": {
+          "n": 0,
+          "tp": 0,
+          "tertukar": 0,
+          "terlewat": 0,
+          "fp": 0,
+          "fp_latar": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ditemukan": 0
+        },
+        "gelas_kaca": {
+          "n": 215,
+          "tp": 165,
+          "tertukar": 0,
+          "terlewat": 50,
+          "fp": 32,
+          "fp_latar": 32,
+          "precision": 0.8375634517766497,
+          "recall": 0.7674418604651163,
+          "f1": 0.8009708737864079,
+          "ditemukan": 165,
+          "tertukar_per_gt": 0.0,
+          "tertukar_per_ditemukan": 0.0,
+          "tertukar_per_ditemukan_CI95": [
+            0.0,
+            0.0221
+          ]
+        },
+        "fp_latar_per_gambar": 0.3018867924528302
+      }
+    },
+    "rf_cups": {
+      "metrik": {
+        "mAP50": 0.850305383807592,
+        "mAP50_95": 0.7346184514152546,
+        "AP50_plastik": 0.952471232731463,
+        "AP50_kaca": 0.748139534883721,
+        "mAP50_tanpa_kelas": 0.895662610762598,
+        "mAP50_95_tanpa_kelas": 0.7784409998163436,
+        "recall_plastik": 0.9333333333333333,
+        "recall_kaca": 0.6764705882352942,
+        "precision_plastik": 0.8936170212765957,
+        "precision_kaca": 0.8214285714285714,
+        "tertukar_plastik_per_gt": 0.022222222222222223,
+        "tertukar_kaca_per_gt": 0.058823529411764705,
+        "akurasi_bahan_bersyarat": 0.9558823529411765,
+        "fp_latar_per_gambar": 0.21875
+      },
+      "titik_conf025_iou050": {
+        "gelas_plastik": {
+          "n": 45,
+          "tp": 42,
+          "tertukar": 1,
+          "terlewat": 2,
+          "fp": 5,
+          "fp_latar": 3,
+          "precision": 0.8936170212765957,
+          "recall": 0.9333333333333333,
+          "f1": 0.9130434782608695,
+          "ditemukan": 43,
+          "tertukar_per_gt": 0.022222222222222223,
+          "tertukar_per_ditemukan": 0.023255813953488372,
+          "tertukar_per_ditemukan_CI95": [
+            0.0006,
+            0.1229
+          ]
+        },
+        "gelas_kaca": {
+          "n": 34,
+          "tp": 23,
+          "tertukar": 2,
+          "terlewat": 9,
+          "fp": 5,
+          "fp_latar": 4,
+          "precision": 0.8214285714285714,
+          "recall": 0.6764705882352942,
+          "f1": 0.7419354838709677,
+          "ditemukan": 25,
+          "tertukar_per_gt": 0.058823529411764705,
+          "tertukar_per_ditemukan": 0.08,
+          "tertukar_per_ditemukan_CI95": [
+            0.0098,
+            0.2603
+          ]
+        },
+        "fp_latar_per_gambar": 0.21875
+      }
+    },
+    "rf_plastic_cups_test": {
+      "metrik": {
+        "mAP50": 0.8870114382650834,
+        "mAP50_95": 0.7886494695598408,
+        "AP50_plastik": 0.8870114382650834,
+        "AP50_kaca": 0.0,
+        "mAP50_tanpa_kelas": 0.9021350425355241,
+        "mAP50_95_tanpa_kelas": 0.7990976344144549,
+        "recall_plastik": 0.8387096774193549,
+        "recall_kaca": 0.0,
+        "precision_plastik": 0.9397590361445783,
+        "precision_kaca": 0.0,
+        "tertukar_plastik_per_gt": 0.021505376344086023,
+        "tertukar_kaca_per_gt": NaN,
+        "akurasi_bahan_bersyarat": 0.975,
+        "fp_latar_per_gambar": 0.0975609756097561
+      },
+      "titik_conf025_iou050": {
+        "gelas_plastik": {
+          "n": 93,
+          "tp": 78,
+          "tertukar": 2,
+          "terlewat": 13,
+          "fp": 5,
+          "fp_latar": 5,
+          "precision": 0.9397590361445783,
+          "recall": 0.8387096774193549,
+          "f1": 0.8863636363636364,
+          "ditemukan": 80,
+          "tertukar_per_gt": 0.021505376344086023,
+          "tertukar_per_ditemukan": 0.025,
+          "tertukar_per_ditemukan_CI95": [
+            0.003,
+            0.0874
+          ]
+        },
+        "gelas_kaca": {
+          "n": 0,
+          "tp": 0,
+          "tertukar": 0,
+          "terlewat": 0,
+          "fp": 5,
+          "fp_latar": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ditemukan": 0
+        },
+        "fp_latar_per_gambar": 0.0975609756097561
+      }
+    },
+    "rf_plastic_waste": {
+      "metrik": {
+        "mAP50": 0.9938407015032211,
+        "mAP50_95": 0.9214269866674227,
+        "AP50_plastik": 0.9938407015032211,
+        "AP50_kaca": 0.0,
+        "mAP50_tanpa_kelas": 0.9938407015032211,
+        "mAP50_95_tanpa_kelas": 0.9213240325505151,
+        "recall_plastik": 0.9923076923076923,
+        "recall_kaca": 0.0,
+        "precision_plastik": 0.9555555555555556,
+        "precision_kaca": 0.0,
+        "tertukar_plastik_per_gt": 0.0,
+        "tertukar_kaca_per_gt": NaN,
+        "akurasi_bahan_bersyarat": 1.0,
+        "fp_latar_per_gambar": 0.057692307692307696
+      },
+      "titik_conf025_iou050": {
+        "gelas_plastik": {
+          "n": 130,
+          "tp": 129,
+          "tertukar": 0,
+          "terlewat": 1,
+          "fp": 6,
+          "fp_latar": 6,
+          "precision": 0.9555555555555556,
+          "recall": 0.9923076923076923,
+          "f1": 0.9735849056603774,
+          "ditemukan": 129,
+          "tertukar_per_gt": 0.0,
+          "tertukar_per_ditemukan": 0.0,
+          "tertukar_per_ditemukan_CI95": [
+            0.0,
+            0.0282
+          ]
+        },
+        "gelas_kaca": {
+          "n": 0,
+          "tp": 0,
+          "tertukar": 0,
+          "terlewat": 0,
+          "fp": 0,
+          "fp_latar": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ditemukan": 0
+        },
+        "fp_latar_per_gambar": 0.057692307692307696
+      }
+    },
+    "taco": {
+      "metrik": {
+        "mAP50": 0.6894200887902331,
+        "mAP50_95": 0.5631106742796668,
+        "AP50_plastik": 0.6238401775804661,
+        "AP50_kaca": 0.755,
+        "mAP50_tanpa_kelas": 0.630743119865879,
+        "mAP50_95_tanpa_kelas": 0.48205774769622584,
+        "recall_plastik": 0.5454545454545454,
+        "recall_kaca": 0.6666666666666666,
+        "precision_plastik": 0.75,
+        "precision_kaca": 0.6666666666666666,
+        "tertukar_plastik_per_gt": 0.0,
+        "tertukar_kaca_per_gt": 0.0,
+        "akurasi_bahan_bersyarat": 1.0,
+        "fp_latar_per_gambar": 0.2
+      },
+      "titik_conf025_iou050": {
+        "gelas_plastik": {
+          "n": 22,
+          "tp": 12,
+          "tertukar": 0,
+          "terlewat": 10,
+          "fp": 4,
+          "fp_latar": 4,
+          "precision": 0.75,
+          "recall": 0.5454545454545454,
+          "f1": 0.631578947368421,
+          "ditemukan": 12,
+          "tertukar_per_gt": 0.0,
+          "tertukar_per_ditemukan": 0.0,
+          "tertukar_per_ditemukan_CI95": [
+            0.0,
+            0.2646
+          ]
+        },
+        "gelas_kaca": {
+          "n": 3,
+          "tp": 2,
+          "tertukar": 0,
+          "terlewat": 1,
+          "fp": 1,
+          "fp_latar": 1,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666,
+          "ditemukan": 2,
+          "tertukar_per_gt": 0.0,
+          "tertukar_per_ditemukan": 0.0,
+          "tertukar_per_ditemukan_CI95": [
+            0.0,
+            0.8419
+          ]
+        },
+        "fp_latar_per_gambar": 0.2
+      }
+    }
+  },
+  "bootstrap_CI95": {
+    "mAP50": [
+      0.8286802027652328,
+      0.9112561344035229
+    ],
+    "mAP50_95": [
+      0.7132690862408406,
+      0.7964995383852853
+    ],
+    "AP50_plastik": [
+      0.8903430110626176,
+      0.9685423881563033
+    ],
+    "AP50_kaca": [
+      0.7335406895752343,
+      0.8737467489126862
+    ],
+    "mAP50_tanpa_kelas": [
+      0.8461513239123162,
+      0.9248076745765643
+    ],
+    "mAP50_95_tanpa_kelas": [
+      0.7238355298502908,
+      0.812822991622274
+    ],
+    "recall_plastik": [
+      0.849204260651629,
+      0.939503660857318
+    ],
+    "recall_kaca": [
+      0.6727158135981666,
+      0.8189349055882578
+    ],
+    "precision_plastik": [
+      0.8930668837407921,
+      0.9601620010026121
+    ],
+    "precision_kaca": [
+      0.7523280373831776,
+      0.8739601368185466
+    ],
+    "tertukar_plastik_per_gt": [
+      0.0,
+      0.02712095007494523
+    ],
+    "tertukar_kaca_per_gt": [
+      0.0,
+      0.021645412349383466
+    ],
+    "akurasi_bahan_bersyarat": [
+      0.9764197999719944,
+      0.9979042150083988
+    ],
+    "fp_latar_per_gambar": [
+      0.11509417764118061,
+      0.2269190368455074
+    ]
+  },
+  "uji_negatif": {
+    "gambar": 11,
+    "kotak_per_gambar": 0.0,
+    "gambar_dengan_kotak_palsu": 0.0,
+    "kotak_plastik": 0,
+    "kotak_kaca": 0,
+    "per_kategori": {}
+  }
+}

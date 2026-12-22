@@ -1,0 +1,25 @@
+{
+  "gambar": 1779,
+  "ambang_hamming": 6,
+  "pasangan_hampir_sama": 397,
+  "pasangan_beda_kelompok_rf": 319,
+  "pasangan_lintas_sumber": 4,
+  "pasangan_lintas_split_lama": 137,
+  "gambar_uji_lama_punya_kembaran_di_latih_val": 16,
+  "gambar_uji_bocor_per_sumber": {
+    "rf_plastic_waste": 14,
+    "rf_cups": 1,
+    "rf_plastic_cups_test": 1
+  },
+  "kelompok_rf": 1418,
+  "kelompok_mirip": 1254,
+  "lvis_per_coco_split": {
+    "test/train2017": 53,
+    "test/val2017": 3,
+    "train/train2017": 357,
+    "train/val2017": 11,
+    "val/train2017": 103,
+    "val/val2017": 3
+  },
+  "diperbesar_dari_640": 957
+}
